@@ -1,0 +1,1 @@
+﻿CN=MC Resource Pack Converter, O=MC Resource Pack Converter, C=CN
